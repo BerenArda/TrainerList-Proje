@@ -2,6 +2,8 @@
 
 Spor yapmak isteyenleri kişisel antrenörlerle buluşturan bir web platformu. Dokuz Eylül Üniversitesi YBS3023 Bilişim Sistemleri Analizi ve Tasarımı dersi için **Rekk Sporcu Ürünleri** adına geliştirdik.
 
+**▶ Sunumu izle:** [berenarda.github.io/TrainerList-Proje](https://berenarda.github.io/TrainerList-Proje/)
+
 **Canlı site:** [trainer-list.vercel.app](https://trainer-list.vercel.app)
 
 ![TrainerList ana sayfa](ekran-goruntuleri/ana-sayfa.png)
@@ -37,7 +39,7 @@ Bazı rakamlar: 19 tablo (hepsinde satır düzeyinde güvenlik), 22 migration, 6
 
 - [Detaylı proje raporu](belgeler/TrainerList_Detayli_Proje_Raporu.pdf)
 - [Sunum (PDF)](belgeler/TrainerList_Sunum.pdf)
-- [Animasyonlu sunum](https://berenarda.github.io/TrainerList-Proje/belgeler/TrainerList_Sunum.html): tarayıcıda açılır
+- [Animasyonlu sunum](https://berenarda.github.io/TrainerList-Proje/): tarayıcıda açılır
 
 Firma, değerlendirme raporunda uygulamanın beklentilerini **karşıladığını** belirtti.
 
