@@ -36,7 +36,8 @@ Bazı rakamlar: 19 tablo (hepsinde satır düzeyinde güvenlik), 22 migration, 6
 ## Belgeler
 
 - [Detaylı proje raporu](belgeler/TrainerList_Detayli_Proje_Raporu.pdf)
-- [Sunum](belgeler/TrainerList_Sunum.pdf)
+- [Sunum (PDF)](belgeler/TrainerList_Sunum.pdf)
+- [Animasyonlu sunum (HTML)](belgeler/TrainerList_Sunum.html): indirip tarayıcıda açabilirsiniz
 
 Firma, değerlendirme raporunda uygulamanın beklentilerini **karşıladığını** belirtti.
 
